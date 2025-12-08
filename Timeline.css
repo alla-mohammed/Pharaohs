@@ -1,0 +1,175 @@
+body {
+    margin: 0;
+    text-align: center;
+    background: #FAEFDF; 
+    color: #3B2F2F;
+    font-family:'Times New Roman', Times, serif !important; 
+}
+
+
+header {
+    background: #0A4B8C;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    margin-bottom: 0;
+    z-index: 1000;
+}
+
+.logo{
+    font-weight: bolder;
+    font-size: 25px;
+    display: flex;
+    align-items: center; 
+    gap: 10px; 
+}
+
+nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.current{
+    font-weight: bolder;
+    color:#0A4B8C;
+    background-color: #FAEFDF;
+    border-radius: 5px;
+    padding: 5px;
+   
+}
+
+.timeline-title {
+    font-size: 32px;
+    margin-bottom: 20px;
+    text-align: center;
+    border-bottom: 4px dashed #0A4B8C;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.timeline-table {
+    width: 80%;
+    margin: 20px auto;
+    border-radius: 15px;
+    font-weight: bolder;
+}
+
+.timeline-table thead {
+    background-color: #0A4B8C;
+    color: white;
+    font-size: 18px;
+    border-radius: 15px;
+
+}
+
+.timeline-table th, 
+.timeline-table td {
+    padding: 15px;
+    border: 1px solid #ddd;
+    text-align: left;
+    border-radius: 15px;
+
+}
+.timeline-table td {
+  background-color: #f6f6f6;
+
+}
+
+
+
+
+
+footer {
+    background: #0A4B8C; 
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+
+
+@media (max-width: 600px) {
+    .timeline::after {
+        left: 10px;
+    }
+
+    .timeline-item {
+        width: 80%;
+        margin: auto;
+        
+        left: 0 !important;
+    }
+
+    .timeline-item::before {
+        left: -2px !important;
+    }
+
+}
+
+@media (max-width: 800px) {
+    header {
+        padding: 15px 20px;
+        text-align: center;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 10px;
+        
+
+    }
+
+    nav a {
+        font-size: 12px;
+        
+    }
+
+    .timeline {
+    max-width: 500px;
+}
+
+
+      
+
+}
+
+@media (max-width: 900px) and (min-width: 801px) {
+    .logo {
+        font-size: 23px;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+     nav a {
+        font-size: 12px;
+        
+    }
+
+  .timeline {
+    max-width: 600px;
+}
+
+
+
+}
+
+@media (max-width: 1000px) and (min-width: 901px) {
+      nav a {
+        font-size: 13px;
+        
+    }
+}

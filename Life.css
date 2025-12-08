@@ -1,0 +1,165 @@
+:root{
+    --blue:#0A4B8C;
+    --accent:#1C6E8C;
+    --muted:#FAEFDF;
+    --card-bg:#ffffff;
+    --border:#D4A373;
+    --teal:#D4A373;
+    --t:#D4A373 ;
+    --w:#FAEFDF  ;
+    font-family: 'Inter';
+    }
+    *{box-sizing:border-box}
+body {
+    margin: 0;
+    background: #FAEFDF; 
+    color: #3B2F2F;
+    font-family:'Times New Roman', Times, serif !important; 
+}
+
+header {
+    background: #0A4B8C;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    margin-bottom: 0;
+    z-index: 1000;
+}
+
+.logo{
+     font-weight: bolder;
+     font-size: 25px;
+    display: flex;
+    align-items: center; 
+    gap: 10px; 
+}
+
+nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.current{
+    font-weight: bolder;
+    color:#0A4B8C;
+    background-color: #FAEFDF;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+.landing{
+    background:var(--blue);
+    color:#fff;
+    padding:52px 20px;
+    text-align:center;
+    }
+.landing h1{margin:0; font-size:32px; font-weight:800; letter-spacing:0.5px}
+.landing p{margin:6px 0 0; opacity:0.95}
+
+.container{
+    max-width:980px; margin:30px auto; padding:0 18px
+}
+
+.overview{
+    background:linear-gradient(180deg, rgba(255,255,255,0.7), rgba(255,255,255,0.9));
+    border-left:6px solid transparent; padding:26px; border-radius:6px; margin-bottom:22px;
+    box-shadow:0 1px 0 rgba(0,0,0,0.03);
+}
+    .overview h2{margin:0 0 8px; font-size:22px; color:#111}
+    .overview p{margin:0; color:#333; line-height:1.5}
+
+.card{
+    display:flex; gap:18px; align-items:flex-start;
+    background:var(--card-bg); padding:22px; margin:18px 0; border-radius:8px;
+    border-left:6px solid var(--teal);
+    box-shadow:0 1px 0 rgba(0,0,0,0.03);
+}
+.card--alt{border-left-color:var(--accent)}
+
+.card__content{flex:1}
+.card__title{margin:0 0 8px; font-size:20px; color:var(--blue); font-weight:700}
+.card__text{margin:0; color:#444; line-height:1.5}
+
+.card__thumb{
+    width:64px; height:64px; flex:0 0 64px; border-radius:8px; display:flex; align-items:center; justify-content:center;
+    background:linear-gradient(180deg, #f3f8fb, #eef6fc); color:var(--teal); font-weight:700; font-size:12px; border:1px solid #e6eef4
+}
+
+.img-container{
+    margin-top: 20px ;
+    width:30rem;
+    height: 17rem;
+}
+.agri{
+    margin-top: 20px ;
+    width:30rem;
+    height: 30rem;
+}
+.img-container img{
+    width:100%;
+    height:100%;
+}
+
+@media (max-width:640px){
+    .landing h1{font-size:22px}
+    .card{flex-direction:row; align-items:center}
+    .card__thumb{width:54px;height:54px}
+}
+
+footer {
+    background: #0A4B8C; 
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 800px) {
+    header {
+        padding: 15px 20px;
+        text-align: center;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+}
+
+@media (max-width: 900px) and (min-width: 801px) {
+    .logo {
+        font-size: 23px;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+}
+
+@media (max-width: 1000px) and (min-width: 901px) {
+      nav a {
+        font-size: 13px;
+        
+    }
+}
